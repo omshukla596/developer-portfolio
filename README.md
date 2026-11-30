@@ -1,5 +1,10 @@
 # Om Shukla — Developer Portfolio
+## Portfolio Sections
 
+1. Linux & System Documentation
+2. Shell Scripting & Automation
+3. GitHub & API Interaction
+4. Web Development Portfolio
 > B.Tech CSE (AI & ML) Student | K.R. Mangalam University, Gurugram | Batch 2026–30
 
 ---
