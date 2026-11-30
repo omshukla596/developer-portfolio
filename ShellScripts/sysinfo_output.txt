@@ -1,0 +1,22 @@
+======================================
+System Information Report
+Name: Om Shukla
+Roll Number: 2601730339
+Date: Sun Nov 29 11:34:48 UTC 2026
+======================================
+
+CPU Information:
+CPU(s):                                  16
+Model name:                              13th Gen Intel(R) Core(TM) i7-13620H
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       553Mi       6.9Gi       4.4Mi       335Mi       7.0Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+     87 systemd-udevd    0.0
+      1 systemd          0.0
+     48 systemd-journal  0.0
+
+Report generated successfully.
